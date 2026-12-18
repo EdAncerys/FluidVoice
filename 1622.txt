@@ -1,0 +1,18 @@
+FluidVoice #1622 | Synthetic regression probe
+Upstream bfd81e2 | macOS 27.4 | Apple Silicon
+
+Before
+FAIL Polish chars=680 maxOutputTokens=256 headroom=true
+FAIL Long Polish chars=4080 maxOutputTokens=1168 headroom=true
+PASS Short prose chars=2999 maxOutputTokens=984 headroom=true
+PASS Long prose chars=16924 maxOutputTokens=256 headroom=false
+PASS Dense ID chars=6000 maxOutputTokens=256 headroom=false
+PASS Unspaced CJK chars=2500 maxOutputTokens=256 headroom=false
+
+After
+PASS Polish chars=680 maxOutputTokens=455 headroom=true
+PASS Long Polish chars=4080 maxOutputTokens=776 headroom=false
+PASS Short prose chars=2999 maxOutputTokens=984 headroom=true
+PASS Long prose chars=16924 maxOutputTokens=256 headroom=false
+PASS Dense ID chars=6000 maxOutputTokens=256 headroom=false
+PASS Unspaced CJK chars=2500 maxOutputTokens=256 headroom=false

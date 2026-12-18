@@ -1,0 +1,8 @@
+FluidVoice #1535 | Synthetic regression probe
+Upstream bfd81e2 | macOS 27.4 | Apple Silicon
+
+Before
+original subscribed: ["open"] next owner: ["closed", "rebound"]
+
+After
+original subscribed: ["open", "closed"] next owner: ["rebound"]

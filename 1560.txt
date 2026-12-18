@@ -1,0 +1,13 @@
+FluidVoice #1560 | Synthetic regression probe
+Upstream bfd81e2 | macOS 27.4 | Apple Silicon
+
+Before
+FAIL Dictation Unavailable training=false queued=true -> visible=true
+PASS Download Failed training=false queued=true -> visible=true
+PASS Dictation Unavailable training=true queued=true -> visible=true
+PASS Dictation Unavailable training=false queued=false -> visible=false
+After
+PASS Dictation Unavailable training=false queued=true -> visible=false
+PASS Download Failed training=false queued=true -> visible=true
+PASS Dictation Unavailable training=true queued=true -> visible=true
+PASS Dictation Unavailable training=false queued=false -> visible=false
